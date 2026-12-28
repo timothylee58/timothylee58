@@ -15,15 +15,11 @@ These days I’m building [NakTahu AI](https://naktahu.my/). You can ask about M
 
 ## More from my table
 
-<p align="center">
-  <a href="https://timothylee58.github.io/rojak-lingo/"><img src="assets/rojak-lingo.png" width="32%" alt="Rojak-Lingo leaderboard"></a>
-  <a href="https://github.com/timothylee58/beattraffic-kl"><img src="assets/beattraffic.png" width="32%" alt="BeatTraffic KL project on GitHub"></a>
-  <a href="https://timothyleeyungyau.site/passes"><img src="assets/cafe-cover.png" width="32%" alt="Café Cover and my Chubb hackathon certificates"></a>
-</p>
+![Project postcards from Petaling Jaya — Rojak-Lingo, BeatTraffic KL and Café Cover](assets/postcards.svg)
 
-- **Rojak-Lingo** tests whether AI can keep up when Malaysians switch languages mid-sentence.
-- **BeatTraffic KL** forecasts daily ridership at 91 train stations in the Klang Valley.
-- **Café Cover** helps small café owners get insurance quotes. Our team won first place at the Chubb AI-Powered Hackathon.
+- **[Rojak-Lingo](https://timothylee58.github.io/rojak-lingo/)** tests whether AI can keep up when Malaysians switch languages mid-sentence.
+- **[BeatTraffic KL](https://github.com/timothylee58/beattraffic-kl)** forecasts daily ridership at 91 train stations in the Klang Valley.
+- **[Café Cover](https://timothyleeyungyau.site/passes)** helps small café owners get insurance quotes. Our team won first place at the Chubb AI-Powered Hackathon.
 
 <p align="center">
   <img src="assets/toolbox.svg" width="580" alt="My toolbox — Python, TypeScript, React, Next.js, FastAPI, LangGraph, pgvector, Azure and Cloudflare. Plus a teh tarik, kurang manis.">
