@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="406" viewBox="0 0 620 406">
+<title>My toolbox · Kedai Mamak, Petaling Jaya</title>
+<style>
+svg{--ink:rgb(12,62,31);--paper:rgb(248,231,197);fill:var(--ink)}
+text{font: bold 22px 'Courier New',monospace}
+.small{font-size:17px;letter-spacing:1px}
+.rule{stroke:var(--ink);stroke-width:2;stroke-dasharray:6 4}
+</style>
+<defs>
+<filter id="grain"><feTurbulence baseFrequency=".52" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+<path id="slip" d="M10 2l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 l7.5 6 7.5-6 V391 H10Z"/>
+<clipPath id="cut"><use href="#slip"/><use href="#slip" transform="rotate(180 310 202)"/></clipPath>
+</defs>
+<g clip-path="url(#cut)">
+<rect width="620" height="404" fill="var(--paper)"/>
+<text x="40" y="45" class="small">KEDAI MAMAK  /  PETALING JAYA</text>
+<text x="38" y="101" style="font:bold 54px Georgia,serif;letter-spacing:-2px">My toolbox</text>
+<g transform="translate(518 65) rotate(-11)" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round">
+<ellipse rx="54" ry="45"/><ellipse rx="49" ry="40" stroke-width="1"/>
+<path d="M-23-9h36l-3 33h-29zM13-4q28-3 10 15l-12 4M-29 25q22 6 48 0M-12-15c7-7-7-8 1-16M0-15c7-7-7-8 1-16"/>
+<path d="M-19-4H9L7 20h-22Z" fill="var(--ink)" stroke="none"/>
+<path d="M-12 1l1 13m6-13v15" stroke="var(--paper)" stroke-width="2"/>
+</g>
+<path class="rule" d="M40 123H580M40 306H580"/>
+<text x="40" y="157">Languages</text><text x="580" text-anchor="end" y="157">Python, TypeScript</text>
+<text x="40" y="190">Web</text><text x="580" text-anchor="end" y="190">React, Next.js</text>
+<text x="40" y="223">APIs</text><text x="580" text-anchor="end" y="223">FastAPI</text>
+<text x="40" y="256">AI &amp; search</text><text x="580" text-anchor="end" y="256">LangGraph, pgvector</text>
+<text x="40" y="289">Hosting</text><text x="580" text-anchor="end" y="289">Azure, Cloudflare</text>
+<text x="40" y="345">1 × Teh tarik</text><text x="580" y="345" text-anchor="end">Kurang manis</text>
+<text x="40" y="378" class="small">MEJA 58</text>
+<path d="M370 370h210" stroke="var(--ink)" stroke-width="19" stroke-dasharray="2 2 6 3 1 3 4 1 2 4 1 2 7 2 3 3"/>
+<rect width="620" height="406" filter="url(#grain)" opacity=".28" style="mix-blend-mode:multiply"/>
+</g></svg>

@@ -25,6 +25,10 @@ These days I’m building [NakTahu AI](https://naktahu.my/). You can ask about M
 - **BeatTraffic KL** forecasts daily ridership at 91 train stations in the Klang Valley.
 - **Café Cover** helps small café owners get insurance quotes. Our team won first place at the Chubb AI-Powered Hackathon.
 
+<p align="center">
+  <img src="assets/toolbox.svg" width="580" alt="My toolbox — Python, TypeScript, React, Next.js, FastAPI, LangGraph, pgvector, Azure and Cloudflare. Plus a teh tarik, kurang manis.">
+</p>
+
 I’m looking for an internship or a full-time role in AI, automation or software engineering. [Let’s talk over teh tarik.](https://timothyleeyungyau.site/contact)
 
 [![A year of my GitHub contributions, drawn as a skyline. Explore it in 3D.](https://timothyleeyungyau.site/skyline.svg)](https://timothyleeyungyau.site/classic#flight-log)
