@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150">
+<title>Terima kasih, jumpa lagi!</title>
+<style>
+svg{--ink:rgb(12,62,31);--paper:rgb(255,229,187);fill:var(--paper)}
+.ink{fill:var(--ink)}
+.line{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round}
+@media(prefers-reduced-motion:no-preference){#paw{transform-origin:641px 144px;animation:wave 4s ease-in-out infinite}}
+@keyframes wave{0%,40%,100%{transform:rotate(0deg)}10%,30%{transform:rotate(-14deg)}20%{transform:rotate(9deg)}}
+</style>
+<filter id="grain"><feTurbulence baseFrequency=".47" numOctaves="3" stitchTiles="stitch"/></filter>
+<rect width="900" height="150" class="ink"/>
+<text x="323" textLength="505" lengthAdjust="spacingAndGlyphs" y="91" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="40" text-anchor="middle">Terima kasih, jumpa lagi!</text>
+<path id="star" d="M39 54q1 19 13 21Q40 76 39 94 37 77 25 75q12-2 14-21"/>
+<use href="#star" x="826" y="-17"/>
+<g id="paw">
+<path d="M614 164l-6-69q-13-35 6-34 6-20 20-6 20-5 18 25l12 84Z"/>
+<g class="ink"><ellipse cx="629" cy="89" rx="13" ry="10"/><circle cx="615" cy="72" r="5"/><circle cx="627" cy="65" r="5"/><circle cx="640" cy="69" r="5"/><path d="M609 111l30 4-30 5m49 8-26 6 29 2"/></g>
+</g>
+<path d="M674 166Q662 124 682 91L683 25Q687 16 727 53Q750 47 772 53Q817 14 818 27L816 91Q835 130 818 166Z"/>
+<path class="ink" d="M691 42l20 18-19 14m116-33-20 19 19 14M730 49l9 25 1-26 10 32 6-33 4 26 10-26M673 97l22 8-26 3m154-11-21 7 26 5M741 113q9-4 18 0l-9 9Z"/>
+<path class="line" d="M704 104q10-15 21 0m49 0q10-15 21 0m-59 22q8 9 14-5 6 14 14 5"/>
+<path stroke="var(--paper)" stroke-width="3" d="M680 122l-26-6m26 16-23 6m158-17 31-8m-31 18 30 6"/>
+<rect width="900" height="150" filter="url(#grain)" opacity=".19"/>
+</svg>

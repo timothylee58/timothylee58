@@ -1,4 +1,4 @@
-[![Selamat datang, I’m Timothy Lee. Visit my mamak in Petaling Jaya, Malaysia.](assets/hello.jpg)](https://timothyleeyungyau.site/)
+[![Selamat datang, I’m Timothy Lee. Visit my mamak in Petaling Jaya, Malaysia.](assets/hello.svg)](https://timothyleeyungyau.site/)
 
 <p align="center">
   <a href="https://timothyleeyungyau.site/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
@@ -34,3 +34,5 @@ I’m looking for an internship or a full-time role in AI, automation or softwar
   <a href="https://timothyleeyungyau.site/after-hours">Supper game</a> &nbsp; · &nbsp;
   <a href="https://timothyleeyungyau.site/passes">Hackathons</a>
 </p>
+
+[![Terima kasih, jumpa lagi! A waving mamak cat.](assets/jumpa-lagi.svg)](https://timothyleeyungyau.site/)
