@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-labelledby="title desc">
+  <title id="title">NakTahu AI — naktahu.my</title>
+  <desc id="desc">The same question about a Malaysian member of parliament in Malay, English and Mandarin.</desc>
+  <style>
+    svg { --ink: rgb(12,62,31); --paper: rgb(248,231,197); color: var(--ink) }
+    text { fill: currentColor; font-family: Georgia, "Times New Roman", serif }
+    .small { font: bold 17px "Courier New", monospace; letter-spacing: 1.8px }
+    .question { font-size: 37px; font-weight: bold; letter-spacing: -.7px }
+    .en, .zh { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .slip { animation: swap 12s linear infinite both }
+      .ms { animation-delay: -.4s }
+      .en { animation-delay: -8.4s }
+      .zh { animation-delay: -4.4s }
+      @keyframes swap {
+        0%, 33.33%, 100% { opacity: 0 }
+        3%, 30% { opacity: 1 }
+      }
+    }
+  </style>
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".56" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="ticket">
+      <path d="M12 1H307a11 11 0 0 0 22 0H888Q899 1 899 12V138Q899 149 888 149H329a11 11 0 0 0-22 0H12Q1 149 1 138V12Q1 1 12 1Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ticket)">
+    <path fill="var(--paper)" d="M0 0H900V150H0Z"/>
+    <g fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M318 16V134" stroke-dasharray="5 6"/>
+      <rect x="12" y="12" width="290" height="126" rx="4"/>
+      <path d="M41 86H273"/>
+      <path d="M801 74H859M840 55L859 74 840 94" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="157" y="71" text-anchor="middle" font-size="45" font-weight="bold" letter-spacing="-2">NakTahu AI</text>
+    <text class="small" x="157" y="116" text-anchor="middle">NAKTAHU.MY</text>
+    <g class="slip ms" lang="ms">
+      <text x="353" y="55" class="small">BAHASA MELAYU</text>
+      <text x="352" y="102" class="question" textLength="420" lengthAdjust="spacingAndGlyphs">Siapa Ahli Parlimen saya?</text>
+    </g>
+    <g class="slip en" lang="en">
+      <text x="353" y="55" class="small">ENGLISH</text>
+      <text x="352" y="102" class="question">Who’s my MP?</text>
+    </g>
+    <g class="slip zh" lang="zh-Hans">
+      <text x="353" y="55" class="small">MANDARIN</text>
+      <text x="352" y="102" class="question">谁是我的国会议员？</text>
+    </g>
+    <rect width="900" height="150" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+  </g>
+</svg>
